@@ -1,8 +1,8 @@
 {
- "version": "1.8.9",
+ "version": "1.8.10",
  "minBase": "1.8.6",
- "file": "pacotes/1.8.9.gz",
- "size": 2472335,
- "sha256": "239e383be1382298cf27991d111cec301156fc4da466f242e71815ec5dc397c7",
- "sig": "PmukwrqCHSquZUQRypEDNahSPP7HPHTBqoK8GpOLcjpSaHnrtwmTj4sCruttXix6qF/zx7c9hhxXTfulljvjQFXL1XQJoeHRKOa3ea4wnT85KcyDU09Y5OvIzIb1Udwvs3mBnvHiXKULc3dZOSigGoW/YksV0TiawOmHz7WjdC5EaCYiFUOofE5jlqCZZsxYjXongda1XAsPNjL7vrps3tPtBpkuCPTvHUmX/Z/Hyo0i4TQmw7ICbvbIVEVET0iyv4VMF0z4/RvalfIN8Ao/4mHHh9rxcPAqETmhECAkdWPS7+bhwCSOdqUKRbi+oB/xmm1lJDzy9RRra3WhGqyD2vTQn3VwUkSs5c4UqZqFUuZQzjvSPTNT54wOLJQcQ/7mnSISmmXq7vxftg7kBfoNBo6Qi7iyzD7Ebq0A53BZhfBKqhG2Gi9Y85KBxlRWFKY+30hJRTKYmV5A/5EDhnOXomuEabLnVnroZ0omRN5r/Xm0fCA5yhwqTBsb2IFYl7sI"
+ "file": "pacotes/1.8.10.gz",
+ "size": 2475234,
+ "sha256": "89a0262f0ebcbd38f378843a162b7bccea1c76679971e0f73b3be66c1677002a",
+ "sig": "JylTk1Xq+NQhLZqo+CrR45xXCPJZYzN6+kD1y2X2eLgmdsbxvD1qPMKIQs4+/dFxSlOG77PBVNF3HYWCQx98KRKH3h6bXzNaC2vOwMzUUvBypBXqL4DEVR5oeXuDXywYO43GXcaIqEd8SqAomVxufPIKhcCQseLs9dqtmh/LXSMBGHrd9grEOBTiVXEeVJimh4BhhiTh14lxj7EPx8/AvKBPU7juMAiIm8jzGhwlCN5Jb7+n5ouwMq3pah+sSPW7TuRjHGBRg5qD5HPw2Tnnn6+6az2fx7m6ifJXc+LKc7uxggtNx2gYC5DTpasYKoqF78DsHSYMJTZ0cZa/bOdebjCFfpcPh9LPTeuuDyN3afxCCa6LqHv6//JaggzL24uMZyaf3eL5wd4rGeue9Pqtb5W2WHcqPH5VHcULF7JvtQWSeNvs0mVrNmtih18fd740mIiE2Q2sZPw+/iwuVcHiwGW5RNCM1v9bMlBZGamxH9GwuWNVB0/agRb76kvLJw8T"
 }
